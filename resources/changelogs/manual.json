@@ -1,0 +1,103 @@
+{
+	"titles": [
+		"Geometry Dash 2.67 Soon™",
+		"Geometry Dash Emergency Patch",
+		"Geometry Dash 2.6767",
+		"Geometry Dash Hotfix 67"
+	],
+	"subtitles": [
+		"Totally Real Patch Notes",
+		"Patch notes discovered behind the menu",
+		"Definitely an official changelog",
+		"Questionable update notes",
+		"Update server response: trust me bro"
+	],
+	"buttons": [
+		"Thanks Rob",
+		"I Read Nothing",
+		"Seems Balanced",
+		"Finally, 2.3",
+		"This Explains Everything",
+		"Accept Emotional Damage",
+		"Update Later"
+	],
+	"categories": [
+		{
+			"name": "Gameplay",
+			"lines": [
+				"Removed jumping. It was too overpowered.",
+				"Wave now requires a license.",
+				"Spider has been replaced with emotional damage.",
+				"Added input delay.",
+				"Dash orbs now require written consent.",
+				"Practice Mode now judges you.",
+				"Fixed an issue where players could occasionally succeed.",
+				"UFO physics now depends on current mood.",
+				"Ship control has been moved. Where? idk."
+			]
+		},
+		{
+			"name": "Levels",
+			"lines": [
+				"Stereo Madness has been promoted to Extreme Demon.",
+				"Back on Track renamed to Back on Taxes.",
+				"Recent Tab now comes with a health warning.",
+				"Map Packs now legally count as psychological warfare.",
+				"Daily Level now has a 7% chance to be good (from 1%).",
+				"Auto levels now require player input due to budget cuts.",
+				"Bloodbath now starts at 98%.",
+				"Every level named 'Unnamed 0' now has diplomatic immunity.",
+				"Gauntlets now require a signed waiver.",
+				"Tiny levels are now legally a difficulty."
+			]
+		},
+		{
+			"name": "Editor",
+			"lines": [
+				"Editor has been replaced with Microsoft Excel (thanks SMJS).",
+				"Move trigger now moves your house slightly left.",
+				"Rotate trigger now rotates your monitor.",
+				"Deleted all glow. Nobody noticed.",
+				"Object limit changed to 4 for balancing.",
+				"Copy and paste now requires eye contact."
+			]
+		},
+		{
+			"name": "UI",
+			"lines": [
+				"Settings button now has trust issues.",
+                "Added more bumpscosity (Thanks GD Cologne)",
+				"Profile button now opens your criminal record.",
+				"Added 14 more confirmation popups before quitting.",
+				"Removed readable fonts for balancing.",
+				"Vault codes now respond with sarcasm."
+			]
+		},
+		{
+			"name": "Bug Fixes",
+			"lines": [
+				"Fixed a bug where players were having fun.",
+				"Fixed 99% deaths not being emotionally devastating enough.",
+				"Fixed crash caused by thinking about 2.3.",
+				"Fixed typo in RobTop's dreams.",
+				"Fixed an exploit where players enjoyed Map Packs.",
+				"Fixed nothing. Again.",
+				"Fixed rare issue where the game respected your time."
+			]
+		},
+		{
+			"name": "Known Issues",
+			"lines": [
+				"Jumping may not work if the game dislikes you.",
+				"Some demons may bite.",
+				"RobTop may appear incorrectly in mirrors.",
+				"Practice Mode may leak shame into Normal Mode.",
+				"Spikes may suddenly appear.",
+				"Fun is still under investigation.",
+				"Player skill may not load correctly on some devices.",
+				"Hope may be deleted during maintenance.",
+				"Some cubes may experience identity loss."
+			]
+		}
+	]
+}

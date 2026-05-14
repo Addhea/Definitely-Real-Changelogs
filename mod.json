@@ -1,0 +1,51 @@
+{
+	"geode": "5.7.1",
+	"gd": {
+		"win": "2.2081",
+		"mac": "2.2081",
+		"android": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "addhea.definitely-real-changelogs",
+	"name": "Definitely Real Changelogs",
+	"version": "1.0.0-alpha.2",
+	"developer": "Addhea",
+	"description": "Shows totally real GD patch notes trust.",
+	"tags": ["joke", "customization"],
+	"dependencies":{
+		"geode.node-ids": {
+			"version": ">=1.0.0",
+			"required": true
+		}
+	},
+	"settings": {
+		"show-on-startup": {
+			"type": "bool",
+			"name": "Show on Startup",
+			"description": "Shows a totally real update popup when the game opens.",
+			"default": true
+		},
+		"startup-chance": {
+			"type": "int",
+			"name": "Startup Chance",
+			"description": "Chance for startup patch notes to appear.",
+			"default": 40,
+			"min": 0,
+			"max": 100
+		},
+		"notes-per-popup": {
+			"type": "int",
+			"name": "Notes Per Popup",
+			"description": "Maximum number of fake changelog entries shown.",
+			"default": 10,
+			"min": 3,
+			"max": 24
+		}
+	},
+	"resources": {
+		"files": [
+			"resources/changelogs/manual.json",
+			"resources/changelogs/startup.json"
+		]
+	}
+}

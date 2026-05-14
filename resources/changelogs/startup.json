@@ -1,0 +1,84 @@
+{
+	"titles": [
+		"Geometry Dash 2.3 Startup Patch",
+		"Geometry Dash 2.2 Hotfix. Again",
+		"Geometry Dash Launch Notes",
+		"Geometry Dash Login Incident"
+	],
+	"subtitles": [
+		"Welcome back. Unfortunately.",
+		"Startup patch notes",
+		"Fresh lies from the server",
+		"Official launch changelog",
+		"Daily misinformation package",
+		"Main menu has prepared a statement",
+		"Geometry Dash has detected a returning player"
+	],
+	"buttons": [
+		"Begin Suffering",
+		"Thanks Rob",
+		"Launch Anyway",
+		"I Accept",
+		"Seems Safe",
+		"Proceed Incorrectly",
+		"Open The Cube"
+	],
+	"categories": [
+		{
+			"name": "Startup",
+			"lines": [
+				"Added a small chance for the game to judge you immediately.",
+				"Reduced startup optimism by 35%.",
+				"Added fake patch notes before anything useful happens.",
+				"Game now checks if you are emotionally prepared. It ignores the result.",
+				"Startup sequence now includes a disappointment phase.",
+				"Startup logo now loads one frame per second for optimization reasons.",
+				"Menu cube has been authorized to stare."
+			]
+		},
+		{
+			"name": "Gameplay",
+			"lines": [
+				"Jumping has been temporarily allowed pending review.",
+				"Orbs now pretend they did not see your click.",
+				"Ship physics now considers your confidence level.",
+				"Wave sections now smell fear.",
+				"Portals now reserve the right to confuse you.",
+				"Dash pads now check your vibes before launching.",
+				"Robot jumps now include consent (thanks ery)."
+			]
+		},
+		{
+			"name": "Menu",
+			"lines": [
+				"Play button now hesitates.",
+				"Settings menu now contains one extra setting that does nothing.",
+				"Shopkeeper prices increased due to inflation.",
+				"Icon kit now asks why you keep changing yourself.",
+				"Featured tab has been told to act natural."
+			]
+		},
+		{
+			"name": "Network",
+			"lines": [
+				"Online levels now arrive with emotional baggage.",
+				"Server response time improved by lying about it.",
+				"Comment section now refreshes with 8% more nonsense.",
+				"Leaderboard now pretends everything is fine.",
+				"Download failed messages now sound more confident.",
+				"Account sync now sends thoughts and prayers."
+			]
+		},
+		{
+			"name": "Bug Fixes",
+			"lines": [
+				"Fixed rare issue where players started the game with hope.",
+				"Fixed typo in the word 'Soon'. It now takes longer.",
+				"Fixed a crash caused by opening the game and expecting a fun session.",
+				"Fixed performance issue by blaming your PC.",
+				"Fixed nothing but with higher confidence.",
+				"Fixed invisible update notes being too believable."
+			]
+		}
+	]
+}
